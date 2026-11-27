@@ -2,7 +2,7 @@
 
 I'm a frontend developer and I love making silly little projects. I currently am doing freelance, and also possibly making a linux distro? You can contact me at `acrazyquasar@gmail.com`.
 
-## 💻 Languages & Technologies
+## Languages & Tools
 
 ### Languages & Frameworks
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
