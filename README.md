@@ -18,4 +18,4 @@ I'm a frontend developer and I love making silly little projects. I currently am
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Assembly](https://img.shields.io/badge/Assembly-525252?style=for-the-badge&logo=assemblyscript&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=dotnet&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAyTDIxIDdWMTdMMTIgMjJMMyAxN1Y3TDEyIDJaTTExLjUgOEExIDQgMCAwIDAgOCAxMkE0IDQgMCAwIDAgMTEuNSAxNkgxMy41VjE0SDEyQTIgMiAwIDAgMSAxMCAxMkEyIDIgMCAwIDEgMTIgMTBIMTMuNVY4SDExLjVaTTE1IDlWMTFIMTRWMTJIMTVWMTNIMTZWMTRIMTVWMTZIMTZWMTRIMTdWMTNIMTZWMTRIMTVWMTRaIi8+PC9zdmc+&logoColor=white)
