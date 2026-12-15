@@ -19,5 +19,5 @@ I'm a frontend developer and I love making silly little projects. I currently am
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Assembly](https://img.shields.io/badge/Assembly-525252?style=for-the-badge&logo=assemblyscript&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAyTDIxIDdWMTdMMTIgMjJMMyAxN1Y3TDEyIDJaTTExLjUgOEExIDQgMCAwIDAgOCAxMkE0IDQgMCAwIDAgMTEuNSAxNkgxMy41VjE0SDEyQTIgMiAwIDAgMSAxMCAxMkEyIDIgMCAwIDEgMTIgMTBIMTMuNVY4SDExLjVaTTE1IDlWMTFIMTRWMTJIMTVWMTNIMTZWMTRIMTVWMTZIMTZWMTRIMTdWMTNIMTZWMTRIMTVWMTRaIi8+PC9zdmc+&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-DEA584?style=for-the-badge&logo=rust&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-FF5500?style=for-the-badge&logo=rust&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
